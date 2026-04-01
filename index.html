@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IlmiyNashr — Ilmiy Jurnal Platformasi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container topbar">
+      <h1>IlmiyNashr</h1>
+      <nav>
+        <a href="#about">Jurnal haqida</a>
+        <a href="#issues">Soni</a>
+        <a href="#articles">Maqolalar</a>
+        <a href="#submit">Maqola yuborish</a>
+      </nav>
+    </div>
+    <div class="container hero">
+      <h2>Ilmiy maqolalarni nashr qilish uchun zamonaviy jurnal sayti</h2>
+      <p>
+        Mualliflar uchun qulay yuborish jarayoni, tahririyat uchun boshqaruv,
+        o'quvchilar uchun esa toifalangan maqolalar kutubxonasi.
+      </p>
+      <a class="btn" href="#submit">Maqola yuborish</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="container card-grid">
+      <article class="card">
+        <h3>Double-blind tekshiruv</h3>
+        <p>Maqolalar anonim tarzda ko'rib chiqiladi va ekspert bahosi asosida qabul qilinadi.</p>
+      </article>
+      <article class="card">
+        <h3>DOI va indeksatsiya</h3>
+        <p>Qabul qilingan ishlarga DOI biriktirish va xalqaro bazalarga tayyor metadata.</p>
+      </article>
+      <article class="card">
+        <h3>Ochiq kirish</h3>
+        <p>O'quvchilar maqolalarni bepul o'qishi, yuklab olishi va iqtibos qilishi mumkin.</p>
+      </article>
+    </section>
+
+    <section id="issues" class="container section">
+      <h2>So'nggi sonlar</h2>
+      <div class="issue-list">
+        <div class="issue-item">
+          <h4>2026, 1-son (Yanvar–Mart)</h4>
+          <p>Axborot texnologiyalari, pedagogika va biotibbiyot bo'yicha 18 ta maqola.</p>
+        </div>
+        <div class="issue-item">
+          <h4>2025, 4-son (Oktyabr–Dekabr)</h4>
+          <p>Sun'iy intellekt va ma'lumotlar tahlili yo'nalishidagi maxsus son.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="articles" class="container section">
+      <h2>Qidiruv va maqolalar ro'yxati</h2>
+      <input id="searchInput" type="search" placeholder="Maqola nomi yoki kalit so'z bo'yicha qidiring..." />
+      <ul id="articleList" class="article-list"></ul>
+    </section>
+
+    <section id="submit" class="container section">
+      <h2>Maqola yuborish</h2>
+      <form id="submissionForm" class="submission-form">
+        <label>
+          Muallif F.I.Sh
+          <input type="text" name="author" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Maqola nomi
+          <input type="text" name="title" required />
+        </label>
+        <label>
+          Yo'nalish
+          <select name="field" required>
+            <option value="">Tanlang</option>
+            <option>Kompyuter fanlari</option>
+            <option>Tibbiyot</option>
+            <option>Iqtisodiyot</option>
+            <option>Pedagogika</option>
+            <option>Boshqa</option>
+          </select>
+        </label>
+        <label>
+          Annotatsiya
+          <textarea name="abstract" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="btn">Yuborish</button>
+      </form>
+      <p id="formMessage" class="form-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 IlmiyNashr. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
